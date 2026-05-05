@@ -1,0 +1,522 @@
+{
+  "title": "Zotero 醴陵 collection archive",
+  "zotero_collection": {
+    "key": "RCXDIAWX",
+    "name": "醴陵"
+  },
+  "exported_at": "2026-05-05T17:29:01+08:00",
+  "item_count": 20,
+  "unique_file_count": 19,
+  "duplicate_file_count": 1,
+  "dedupe_method": "First by normalized URL, then by SHA-256 of Zotero attachment files. Duplicate items retain metadata and point to the first archived file.",
+  "items": [
+    {
+      "order": 1,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "ZM48S9X6",
+      "zotero_attachment_key": "RAQVFS6G",
+      "title": "中国烟花三角地_管理滚动新闻_新浪财经_新浪网",
+      "date": "",
+      "url": "https://m.cj.sina.cn/page/aHR0cDovL2ZpbmFuY2Uuc2luYS5jb20uY24vbGVhZGVyc2hpcC9tcm9sbC8yMDEwMDIyNi8xNTI0NzQ2NTQ1MC5zaHRtbA?from=redirect",
+      "normalized_url": "https://m.cj.sina.cn/page/aHR0cDovL2ZpbmFuY2Uuc2luYS5jb20uY24vbGVhZGVyc2hpcC9tcm9sbC8yMDEwMDIyNi8xNTI0NzQ2NTQ1MC5zaHRtbA?from=redirect",
+      "abstract": "",
+      "attachment": {
+        "title": "中国烟花三角地_管理滚动新闻_新浪财经_新浪网",
+        "url": "https://m.cj.sina.cn/page/aHR0cDovL2ZpbmFuY2Uuc2luYS5jb20uY24vbGVhZGVyc2hpcC9tcm9sbC8yMDEwMDIyNi8xNTI0NzQ2NTQ1MC5zaHRtbA?from=redirect",
+        "content_type": "text/html",
+        "zotero_path": "storage:aHR0cDovL2ZpbmFuY2Uuc2luYS5jb20uY24vbGVhZGVyc2hpcC9tcm9sbC8yMDEwMDIyNi8xNTI0NzQ2NTQ1MC5zaHRtbA.html",
+        "original_filename": "aHR0cDovL2ZpbmFuY2Uuc2luYS5jb20uY24vbGVhZGVyc2hpcC9tcm9sbC8yMDEwMDIyNi8xNTI0NzQ2NTQ1MC5zaHRtbA.html",
+        "bytes": 180585,
+        "sha256": "3fc2128841fdafd3e4b97434fe121b1797d7da615243c59299100c86071142e1",
+        "archive_file": "archives/zotero-liling/items/001-ZM48S9X6-中国烟花三角地_管理滚动新闻_新浪财经_新浪网/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 2,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "GCH2KAXD",
+      "zotero_attachment_key": "4WK7FV7Z",
+      "title": "湖南烟花爆炸案告破",
+      "date": "2003-07-03",
+      "url": "https://news.sina.cn/sa/2003-07-03/detail-ikknscsi0692040.d.html",
+      "normalized_url": "https://news.sina.cn/sa/2003-07-03/detail-ikknscsi0692040.d.html",
+      "abstract": "据新华社长沙7月2日电湖南醴陵市委有关部门2日向新华社记者通报，致10人死亡的醴陵市蓝月亮高级烟花制造厂爆炸案经公安部门取证调查...",
+      "attachment": {
+        "title": "Snapshot",
+        "url": "https://news.sina.cn/sa/2003-07-03/detail-ikknscsi0692040.d.html",
+        "content_type": "text/html",
+        "zotero_path": "storage:detail-ikknscsi0692040.d.html",
+        "original_filename": "detail-ikknscsi0692040.d.html",
+        "bytes": 1138634,
+        "sha256": "68114709a3de9c5b86f790161b1d2e5899b8880ae12ef56d582bf57d3cd7c6f9",
+        "archive_file": "archives/zotero-liling/items/002-GCH2KAXD-湖南烟花爆炸案告破/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 3,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "G7GSG2HP",
+      "zotero_attachment_key": "LRHFUPHT",
+      "title": "新闻中心_搜狐网站",
+      "date": "",
+      "url": "https://news.sohu.com/18/36/blank210513618.shtml",
+      "normalized_url": "https://news.sohu.com/18/36/blank210513618.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "新闻中心_搜狐网站",
+        "url": "https://news.sohu.com/18/36/blank210513618.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:blank210513618.html",
+        "original_filename": "blank210513618.html",
+        "bytes": 139765,
+        "sha256": "3765661ddd8def2f2f4b46a9621265397cd2e995f64eb9807a475e7a7d7b119a",
+        "archive_file": "archives/zotero-liling/items/003-G7GSG2HP-新闻中心_搜狐网站/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 4,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "IBTGXLK5",
+      "zotero_attachment_key": "HALNPU53",
+      "title": "湖南醴陵特大爆炸案告破",
+      "date": "2003-07-03",
+      "url": "https://news.sina.cn/sa/2003-07-03/detail-ikkntiak7533206.d.html",
+      "normalized_url": "https://news.sina.cn/sa/2003-07-03/detail-ikkntiak7533206.d.html",
+      "abstract": "据新华社长沙7月2日电（记者明星） 湖南醴陵市委有关部门2日向新华社记者通报，致10人死亡的醴陵市蓝月亮高级烟花制造厂爆炸案经公安部门取证调查...",
+      "attachment": {
+        "title": "Snapshot",
+        "url": "https://news.sina.cn/sa/2003-07-03/detail-ikkntiak7533206.d.html",
+        "content_type": "text/html",
+        "zotero_path": "storage:detail-ikkntiak7533206.d.html",
+        "original_filename": "detail-ikkntiak7533206.d.html",
+        "bytes": 1079594,
+        "sha256": "57cdf8892d93cd8c501eb4303e454af3a134c93e526ed59a8f617c7b9fce0b85",
+        "archive_file": "archives/zotero-liling/items/004-IBTGXLK5-湖南醴陵特大爆炸案告破/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 5,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "GPQ4ULWK",
+      "zotero_attachment_key": "NSMRZXFM",
+      "title": "NewspaperSG - 联合晚报 (Lian He Wan Bao), 29 June 2003",
+      "date": "",
+      "url": "https://eresources.nlb.gov.sg/newspapers/digitised/issue/lhwb20030629-2",
+      "normalized_url": "https://eresources.nlb.gov.sg/newspapers/digitised/issue/lhwb20030629-2",
+      "abstract": "",
+      "attachment": {
+        "title": "NewspaperSG - 联合晚报 (Lian He Wan Bao), 29 June 2003",
+        "url": "https://eresources.nlb.gov.sg/newspapers/digitised/issue/lhwb20030629-2",
+        "content_type": "text/html",
+        "zotero_path": "storage:lhwb20030629-2.html",
+        "original_filename": "lhwb20030629-2.html",
+        "bytes": 3908282,
+        "sha256": "a2f7858f0b8ce0bb12ed3a39236b9832b924b6937848c0a8bc008843617478d8",
+        "archive_file": "archives/zotero-liling/items/005-GPQ4ULWK-NewspaperSG---联合晚报-(Lian-He-Wan-Bao),-29-June-2003/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 6,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "9NNRX82Y",
+      "zotero_attachment_key": "GPFYDM9X",
+      "title": "香港新聞 | 第2223頁 | 大紀元",
+      "date": "",
+      "url": "https://www.epochtimes.com/b5/news415.htm",
+      "normalized_url": "https://www.epochtimes.com/b5/news415.htm",
+      "abstract": "",
+      "attachment": {
+        "title": "Snapshot",
+        "url": "https://www.epochtimes.com/b5/news415.htm",
+        "content_type": "text/html",
+        "zotero_path": "storage:news415.html",
+        "original_filename": "news415.html",
+        "bytes": 838843,
+        "sha256": "96de6d054e920ffb9f2a9ae25649a4479b8a42157a8f734c58bfd7a6ec0153d3",
+        "archive_file": "archives/zotero-liling/items/006-9NNRX82Y-香港新聞---第2223頁---大紀元/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 7,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "8YP6YRFB",
+      "zotero_attachment_key": "4YYFT58Z",
+      "title": "湖南醴陵炮竹工廠爆炸九人死亡 | 大紀元",
+      "date": "",
+      "url": "https://www.epochtimes.com/b5/3/6/27/n334648.htm",
+      "normalized_url": "https://www.epochtimes.com/b5/3/6/27/n334648.htm",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南醴陵炮竹工廠爆炸九人死亡 | 大紀元",
+        "url": "https://www.epochtimes.com/b5/3/6/27/n334648.htm",
+        "content_type": "text/html",
+        "zotero_path": "storage:n334648.html",
+        "original_filename": "n334648.html",
+        "bytes": 1807548,
+        "sha256": "e41ae0fad4015c75a5baa6f6f6524ba63dfd5a64afe4c23c475e1ea048ae4d72",
+        "archive_file": "archives/zotero-liling/items/007-8YP6YRFB-湖南醴陵炮竹工廠爆炸九人死亡---大紀元/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 8,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "5JWU8MV9",
+      "zotero_attachment_key": "7FTJEI2Y",
+      "title": "湖南省醴陵市的煙花廠爆炸事件造成至少九人死亡",
+      "date": "2004-01-01",
+      "url": "https://www.rfa.org/cantonese/news/124678-20040101.html",
+      "normalized_url": "https://www.rfa.org/cantonese/news/124678-20040101.html",
+      "abstract": "",
+      "attachment": {
+        "title": "Snapshot",
+        "url": "https://www.rfa.org/cantonese/news/124678-20040101.html",
+        "content_type": "text/html",
+        "zotero_path": "storage:124678-20040101.html",
+        "original_filename": "124678-20040101.html",
+        "bytes": 7934233,
+        "sha256": "4ed0287d0f695a28e0a9c07f9a4e3716e7b01e1ee30ef11fcb0a3e1fa371fb17",
+        "archive_file": "archives/zotero-liling/items/008-5JWU8MV9-湖南省醴陵市的煙花廠爆炸事件造成至少九人死亡/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 9,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "22EQ7DZM",
+      "zotero_attachment_key": "5TWDK7NV",
+      "title": "湖南烟花爆炸10人死亡 据传老板有前科现已在押",
+      "date": "",
+      "url": "https://news.sohu.com/61/28/news210562861.shtml",
+      "normalized_url": "https://news.sohu.com/61/28/news210562861.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南烟花爆炸10人死亡 据传老板有前科现已在押",
+        "url": "https://news.sohu.com/61/28/news210562861.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:news210562861.html",
+        "original_filename": "news210562861.html",
+        "bytes": 201504,
+        "sha256": "ab2b0d370d58dee786980de8312631aed62056de36b3272cf22644a40a597b28",
+        "archive_file": "archives/zotero-liling/items/009-22EQ7DZM-湖南烟花爆炸10人死亡-据传老板有前科现已在押/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 10,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "MY6LIU9N",
+      "zotero_attachment_key": "T7VAHNHW",
+      "title": "湖南醴陵非法煙花作坊爆炸九人死亡 | 大紀元",
+      "date": "2000-01-01",
+      "url": "https://www.epochtimes.com/b5/4/1/1/n440899.htm",
+      "normalized_url": "https://www.epochtimes.com/b5/4/1/1/n440899.htm",
+      "abstract": "湖南省醴陵市昨天發生一起私人煙花作坊爆炸案，已造成九人死亡，五人受傷。新華社今天報導，醴陵是湖南省的煙花鞭炮主產地之一。醴陵市委負責人指出，今天起將清理整頓當地的非法煙花作坊。去年一年，醴陵市先後拘留了六十九名非法煙花作坊老闆，其中十二人被判刑。",
+      "attachment": {
+        "title": "Snapshot",
+        "url": "https://www.epochtimes.com/b5/4/1/1/n440899.htm",
+        "content_type": "text/html",
+        "zotero_path": "storage:n440899.html",
+        "original_filename": "n440899.html",
+        "bytes": 1752718,
+        "sha256": "ff84d2dd443525a9bd42064510b10f9a9b5bc36c8fb062606d3937791a360a5b",
+        "archive_file": "archives/zotero-liling/items/010-MY6LIU9N-湖南醴陵非法煙花作坊爆炸九人死亡---大紀元/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 11,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "8S97UJSQ",
+      "zotero_attachment_key": "CBTH7LE7",
+      "title": "人为报复致10人死亡",
+      "date": "",
+      "url": "https://news.sina.com.cn/c/2003-07-03/0910313799s.shtml",
+      "normalized_url": "https://news.sina.com.cn/c/2003-07-03/0910313799s.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "人为报复致10人死亡",
+        "url": "https://news.sina.com.cn/c/2003-07-03/0910313799s.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:0910313799s.html",
+        "original_filename": "0910313799s.html",
+        "bytes": 135952,
+        "sha256": "a02d401f63a942a3f4fa9b937dd95b240b8a1c44eff3163fbb55ee9bd3ad1252",
+        "archive_file": "archives/zotero-liling/items/011-8S97UJSQ-人为报复致10人死亡/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 12,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "X4554M2W",
+      "zotero_attachment_key": "GLT4SG4V",
+      "title": "湖南醴陵花炮厂爆炸系人为制造 死者有重大嫌疑",
+      "date": "",
+      "url": "https://news.sohu.com/53/77/news210537753.shtml",
+      "normalized_url": "https://news.sohu.com/53/77/news210537753.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南醴陵花炮厂爆炸系人为制造 死者有重大嫌疑",
+        "url": "https://news.sohu.com/53/77/news210537753.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:news210537753.html",
+        "original_filename": "news210537753.html",
+        "bytes": 195599,
+        "sha256": "57587ced375cd26c9df9bd9d315ab0cfe1212987cf20fb41882a8d709fa0fc45",
+        "archive_file": "archives/zotero-liling/items/012-X4554M2W-湖南醴陵花炮厂爆炸系人为制造-死者有重大嫌疑/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 13,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "KAP5IQAU",
+      "zotero_attachment_key": "IRC595EA",
+      "title": "中國╱湖南醴陵一花炮廠發生爆炸9人死 - 香港文匯報",
+      "date": "",
+      "url": "http://news.wenweipo.com/2003/06/27/IN0306270019.htm",
+      "normalized_url": "http://news.wenweipo.com/2003/06/27/IN0306270019.htm",
+      "abstract": "",
+      "attachment": {
+        "title": "中國╱湖南醴陵一花炮廠發生爆炸9人死 - 香港文匯報",
+        "url": "http://news.wenweipo.com/2003/06/27/IN0306270019.htm",
+        "content_type": "text/html",
+        "zotero_path": "storage:IN0306270019.html",
+        "original_filename": "IN0306270019.html",
+        "bytes": 208302,
+        "sha256": "2967b961215ebc3910c3308304245743243b4b35cb8b8965974ed2e41b25c44f",
+        "archive_file": "archives/zotero-liling/items/013-KAP5IQAU-中國╱湖南醴陵一花炮廠發生爆炸9人死---香港文匯報/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 14,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "79JMZ7JU",
+      "zotero_attachment_key": "Q3GNQL7J",
+      "title": "湖南醴陵花炮厂爆炸系人为制造 死者有重大嫌疑",
+      "date": "",
+      "url": "https://news.sohu.com/53/77/news210537753.shtml",
+      "normalized_url": "https://news.sohu.com/53/77/news210537753.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南醴陵花炮厂爆炸系人为制造 死者有重大嫌疑",
+        "url": "https://news.sohu.com/53/77/news210537753.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:news210537753.html",
+        "original_filename": "news210537753.html",
+        "bytes": 195599,
+        "sha256": "38c52b87cd2ec168391734fffa09fa11d57d2889eec4509241105ba4a8339547"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00",
+      "duplicate_of": {
+        "zotero_parent_key": "X4554M2W",
+        "zotero_attachment_key": "GLT4SG4V",
+        "archive_file": "archives/zotero-liling/items/012-X4554M2W-湖南醴陵花炮厂爆炸系人为制造-死者有重大嫌疑/snapshot.html",
+        "sha256": "57587ced375cd26c9df9bd9d315ab0cfe1212987cf20fb41882a8d709fa0fc45",
+        "title": "湖南醴陵花炮厂爆炸系人为制造 死者有重大嫌疑",
+        "url": "https://news.sohu.com/53/77/news210537753.shtml"
+      },
+      "duplicate_reason": "same normalized URL"
+    },
+    {
+      "order": 15,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "2Q5XZG49",
+      "zotero_attachment_key": "P22FSMJI",
+      "title": "湖南醴陵荷花村花炮厂爆炸事故调查",
+      "date": "2004-06-13",
+      "url": "https://news.sina.cn/sa/2004-06-13/detail-ikknscsi3277302.d.html",
+      "normalized_url": "https://news.sina.cn/sa/2004-06-13/detail-ikknscsi3277302.d.html",
+      "abstract": "湖南醴陵一花炮厂发生爆炸 造成2人死亡5人受伤 全身被纱布裹得紧紧地，烧伤面积达到了60%，易艳平睁大已经化脓的眼眶，呆呆地望着醴陵市中医院烧伤科病房里出出进...",
+      "attachment": {
+        "title": "Snapshot",
+        "url": "https://news.sina.cn/sa/2004-06-13/detail-ikknscsi3277302.d.html",
+        "content_type": "text/html",
+        "zotero_path": "storage:detail-ikknscsi3277302.d.html",
+        "original_filename": "detail-ikknscsi3277302.d.html",
+        "bytes": 1013768,
+        "sha256": "ebb9af59849bbdff6f8d83df36583b845074ca47bf3ac36bc1c6a2418b7e00eb",
+        "archive_file": "archives/zotero-liling/items/015-2Q5XZG49-湖南醴陵荷花村花炮厂爆炸事故调查/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 16,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "CWI3UKCJ",
+      "zotero_attachment_key": "7ABCTSFY",
+      "title": "湖南醴陵一花炮厂发生夺命爆炸 已有9人死亡(图)",
+      "date": "",
+      "url": "https://www.chinanews.com.cn/n/2003-06-27/26/318233.html",
+      "normalized_url": "https://www.chinanews.com.cn/n/2003-06-27/26/318233.html",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南醴陵一花炮厂发生夺命爆炸 已有9人死亡(图)",
+        "url": "https://www.chinanews.com.cn/n/2003-06-27/26/318233.html",
+        "content_type": "text/html",
+        "zotero_path": "storage:318233.html",
+        "original_filename": "318233.html",
+        "bytes": 168169,
+        "sha256": "6adb2f81bec52573b3fb4ddc09b137974ac34d293c42bbc3b3b28d7cd1259656",
+        "archive_file": "archives/zotero-liling/items/016-CWI3UKCJ-湖南醴陵一花炮厂发生夺命爆炸-已有9人死亡(图)/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 17,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "8CTZDIZQ",
+      "zotero_attachment_key": "N9XHZPHA",
+      "title": "湖南烟花厂爆炸震碎5公里内2000户人家玻璃(图)",
+      "date": "",
+      "url": "https://news.sohu.com/55/81/news210538155.shtml",
+      "normalized_url": "https://news.sohu.com/55/81/news210538155.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南烟花厂爆炸震碎5公里内2000户人家玻璃(图)",
+        "url": "https://news.sohu.com/55/81/news210538155.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:news210538155.html",
+        "original_filename": "news210538155.html",
+        "bytes": 197644,
+        "sha256": "72f563cfb2850c676eb1a0221b1733788c8f44af23ae1d05bba40c14f66566e1",
+        "archive_file": "archives/zotero-liling/items/017-8CTZDIZQ-湖南烟花厂爆炸震碎5公里内2000户人家玻璃(图)/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 18,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "E58EMML8",
+      "zotero_attachment_key": "MZKLIJKI",
+      "title": "元凶当场被炸死",
+      "date": "",
+      "url": "https://news.sina.com.cn/c/2003-07-03/0935312792s.shtml",
+      "normalized_url": "https://news.sina.com.cn/c/2003-07-03/0935312792s.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "元凶当场被炸死",
+        "url": "https://news.sina.com.cn/c/2003-07-03/0935312792s.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:0935312792s.html",
+        "original_filename": "0935312792s.html",
+        "bytes": 136921,
+        "sha256": "20970774651f1e0ae17aaa30ca1bcd738bc5183a0f58a97f31babc1fc4e6c398",
+        "archive_file": "archives/zotero-liling/items/018-E58EMML8-元凶当场被炸死/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 19,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "7BTNMWLG",
+      "zotero_attachment_key": "8EQW8HE7",
+      "title": "湖南烟花厂爆炸追踪：灾难过后鞭炮作坊旺如旧",
+      "date": "",
+      "url": "https://news.sohu.com/42/38/news210583842.shtml",
+      "normalized_url": "https://news.sohu.com/42/38/news210583842.shtml",
+      "abstract": "",
+      "attachment": {
+        "title": "湖南烟花厂爆炸追踪：灾难过后鞭炮作坊旺如旧",
+        "url": "https://news.sohu.com/42/38/news210583842.shtml",
+        "content_type": "text/html",
+        "zotero_path": "storage:news210583842.html",
+        "original_filename": "news210583842.html",
+        "bytes": 260195,
+        "sha256": "5527311c6565f1a20263480e37dfc55b9733cadcf02354547db8420e81051b3e",
+        "archive_file": "archives/zotero-liling/items/019-7BTNMWLG-湖南烟花厂爆炸追踪：灾难过后鞭炮作坊旺如旧/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    },
+    {
+      "order": 20,
+      "zotero_collection": {
+        "key": "RCXDIAWX",
+        "name": "醴陵"
+      },
+      "zotero_parent_key": "TWPPYEG9",
+      "zotero_attachment_key": "5XAC9ZU8",
+      "title": "僱員被炒 報復炸煙花廠 - 香港文匯報",
+      "date": "",
+      "url": "http://paper.wenweipo.com/2003/06/29/CH0306290120.htm",
+      "normalized_url": "http://paper.wenweipo.com/2003/06/29/CH0306290120.htm",
+      "abstract": "",
+      "attachment": {
+        "title": "僱員被炒 報復炸煙花廠 - 香港文匯報",
+        "url": "http://paper.wenweipo.com/2003/06/29/CH0306290120.htm",
+        "content_type": "text/html",
+        "zotero_path": "storage:CH0306290120.html",
+        "original_filename": "CH0306290120.html",
+        "bytes": 234522,
+        "sha256": "44b3f731fc390eb633365058a361d1ab145c1a89107b3bbd4e2d1f2010d55eb2",
+        "archive_file": "archives/zotero-liling/items/020-TWPPYEG9-僱員被炒-報復炸煙花廠---香港文匯報/snapshot.html"
+      },
+      "exported_at": "2026-05-05T17:29:01+08:00"
+    }
+  ]
+}
