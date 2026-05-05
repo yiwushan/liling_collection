@@ -1,7 +1,8 @@
-# Zotero 醴陵 Collection
+# 2003boom · Zotero 醴陵 Collection
 
 Exported from Zotero collection `醴陵` (`RCXDIAWX`) at `2026-05-05T17:29:01+08:00`.
 
+- Tag: `2003boom`
 - Items: 20
 - Unique attachment files copied: 19
 - Duplicate attachment files skipped: 1

@@ -31,10 +31,6 @@ function fileHref(fromDir, targetRel) {
   return encodeURI(relHref(fromDir, targetRel));
 }
 
-function absoluteGithubPath(relPath) {
-  return `/${relPath}`;
-}
-
 function itemDirMap() {
   const base = path.join(ROOT, "archives/zotero-liling/items");
   const map = new Map();
@@ -70,7 +66,7 @@ function layout({ fromDir = ".", title, body, pageClass = "", description = "Lil
     </a>
     <nav class="site-nav" aria-label="Primary">
       <a href="${home}">首页</a>
-      <a href="${zotero}">Zotero 醴陵</a>
+      <a href="${zotero}">${collectionTag}</a>
     </nav>
   </header>
   ${body}
@@ -101,6 +97,7 @@ function secondaryLink(label, href) {
 const zoteroManifest = readJson("archives/zotero-liling/manifest.json");
 const sinaMeta = readJson("archives/sina-finance-2010-02-26-7465450/metadata.json");
 const dirs = itemDirMap();
+const collectionTag = "2003boom";
 
 const zoteroItems = zoteroManifest.items.map((item) => {
   const key = `${item.order}:${item.zotero_parent_key}`;
@@ -111,51 +108,65 @@ const zoteroItems = zoteroManifest.items.map((item) => {
   return { ...item, dir, snapshot, isDuplicate };
 });
 
-function renderRoot() {
-  const fromDir = ".";
-  const firstZoteroSnapshot = zoteroItems.find((item) => item.snapshot)?.snapshot;
-  const body = `<main>
-    <section class="masthead">
-      <div class="masthead-copy">
-        <h1>醴陵网页归档</h1>
-        <p>本地 HTML 快照、来源链接、元数据与重复记录索引，都可以直接作为静态网页浏览。</p>
+function renderZoteroCards(fromDir) {
+  return zoteroItems.map((item) => {
+    const itemPage = `${item.dir}/index.html`;
+    const sourceUrl = item.url || item.attachment?.url || "";
+    const status = item.isDuplicate ? "duplicate" : "unique";
+    const duplicateText = item.isDuplicate ? `<p class="duplicate-note">Duplicate of ${escapeHtml(item.duplicate_of?.zotero_parent_key || "")}</p>` : "";
+    return `<article class="record-card" data-card data-kind="${status}" data-search-text="${escapeHtml([item.title, item.date, sourceUrl, item.zotero_parent_key, item.zotero_attachment_key, collectionTag].join(" ").toLowerCase())}">
+      ${previewFrame({ fromDir, src: item.snapshot, title: item.title })}
+      <div class="record-body">
+        <p class="meta-line">${escapeHtml(item.date || "undated")} · ${escapeHtml(item.zotero_parent_key)}</p>
+        <h2><a href="${fileHref(fromDir, itemPage)}">${escapeHtml(item.title)}</a></h2>
+        ${duplicateText}
+        <div class="action-row">
+          ${primaryLink("Viewer", fileHref(fromDir, itemPage))}
+          ${secondaryLink("Snapshot", fileHref(fromDir, item.snapshot))}
+          ${secondaryLink("Metadata", fileHref(fromDir, `${item.dir}/metadata.json`))}
+        </div>
       </div>
-      <div class="masthead-stats" aria-label="Archive totals">
-        <div><strong>2</strong><span>Archive sets</span></div>
-        <div><strong>${zoteroManifest.item_count}</strong><span>Zotero items</span></div>
-        <div><strong>${zoteroManifest.unique_file_count}</strong><span>Unique snapshots</span></div>
+    </article>`;
+  }).join("\n");
+}
+
+function renderExpandedCollection({ fromDir, title }) {
+  return `<main>
+    <section class="collection-head">
+      <div>
+        <p class="meta-line"><span class="tag-label">${collectionTag}</span> Zotero collection · ${escapeHtml(zoteroManifest.exported_at)}</p>
+        <h1>${escapeHtml(title)}</h1>
+        <p>${zoteroManifest.item_count} 条记录，${zoteroManifest.unique_file_count} 份唯一本地快照，${zoteroManifest.duplicate_file_count} 个重复项。这个 collection 已包含“中国烟花三角地”。</p>
+      </div>
+      <div class="collection-actions">
+        ${secondaryLink("Manifest JSON", fileHref(fromDir, "archives/zotero-liling/manifest.json"))}
+        ${secondaryLink("Manifest CSV", fileHref(fromDir, "archives/zotero-liling/manifest.csv"))}
       </div>
     </section>
 
-    <section class="archive-list" aria-label="Archive sets">
-      <article class="archive-card">
-        ${previewFrame({ fromDir, src: "archives/sina-finance-2010-02-26-7465450/page.utf8.html", title: sinaMeta.title })}
-        <div class="archive-card-body">
-          <p class="meta-line">2010-02-26 · 新浪财经 / 《锦绣》</p>
-          <h2>${escapeHtml(sinaMeta.title)}</h2>
-          <p>原始页面、UTF-8 副本、正文 Markdown 与校验信息。</p>
-          <div class="action-row">
-            ${primaryLink("打开归档", "archives/sina-finance-2010-02-26-7465450/index.html")}
-            ${secondaryLink("查看网页", "archives/sina-finance-2010-02-26-7465450/page.utf8.html")}
-          </div>
-        </div>
-      </article>
+    <section class="toolbar" aria-label="Archive filters">
+      <label class="search-box">
+        <span>Search</span>
+        <input type="search" data-search placeholder="Title, URL, Zotero key">
+      </label>
+      <div class="segmented" role="group" aria-label="Kind filter">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="unique" aria-pressed="false">Unique</button>
+        <button type="button" data-filter="duplicate" aria-pressed="false">Duplicates</button>
+      </div>
+      <output data-result-count>${zoteroManifest.item_count} records</output>
+    </section>
 
-      <article class="archive-card">
-        ${previewFrame({ fromDir, src: firstZoteroSnapshot, title: "Zotero 醴陵 snapshots" })}
-        <div class="archive-card-body">
-          <p class="meta-line">${escapeHtml(zoteroManifest.exported_at)} · Zotero collection</p>
-          <h2>Zotero 醴陵 Collection</h2>
-          <p>${zoteroManifest.item_count} 条记录，${zoteroManifest.unique_file_count} 份唯一本地快照，${zoteroManifest.duplicate_file_count} 个重复项。</p>
-          <div class="action-row">
-            ${primaryLink("打开 collection", "archives/zotero-liling/index.html")}
-            ${secondaryLink("Manifest", "archives/zotero-liling/manifest.json")}
-          </div>
-        </div>
-      </article>
+    <section class="record-grid" aria-label="Zotero items">
+      ${renderZoteroCards(fromDir)}
     </section>
   </main>`;
-  writeText("index.html", layout({ fromDir, title: "Liling Collection", pageClass: "home-page", body }));
+}
+
+function renderRoot() {
+  const fromDir = ".";
+  const body = renderExpandedCollection({ fromDir, title: collectionTag });
+  writeText("index.html", layout({ fromDir, title: `${collectionTag} · Liling Collection`, pageClass: "collection-page home-page", body }));
 }
 
 function renderSinaPage() {
@@ -195,57 +206,8 @@ function renderSinaPage() {
 
 function renderZoteroCollection() {
   const fromDir = "archives/zotero-liling";
-  const cards = zoteroItems.map((item) => {
-    const itemPage = `${item.dir}/index.html`;
-    const sourceUrl = item.url || item.attachment?.url || "";
-    const status = item.isDuplicate ? "duplicate" : "unique";
-    const duplicateText = item.isDuplicate ? `<p class="duplicate-note">Duplicate of ${escapeHtml(item.duplicate_of?.zotero_parent_key || "")}</p>` : "";
-    return `<article class="record-card" data-card data-kind="${status}" data-search-text="${escapeHtml([item.title, item.date, sourceUrl, item.zotero_parent_key, item.zotero_attachment_key].join(" ").toLowerCase())}">
-      ${previewFrame({ fromDir, src: item.snapshot, title: item.title })}
-      <div class="record-body">
-        <p class="meta-line">${escapeHtml(item.date || "undated")} · ${escapeHtml(item.zotero_parent_key)}</p>
-        <h2><a href="${fileHref(fromDir, itemPage)}">${escapeHtml(item.title)}</a></h2>
-        ${duplicateText}
-        <div class="action-row">
-          ${primaryLink("Viewer", fileHref(fromDir, itemPage))}
-          ${secondaryLink("Snapshot", fileHref(fromDir, item.snapshot))}
-          ${secondaryLink("Metadata", fileHref(fromDir, `${item.dir}/metadata.json`))}
-        </div>
-      </div>
-    </article>`;
-  }).join("\n");
-
-  const body = `<main>
-    <section class="collection-head">
-      <div>
-        <p class="meta-line">Zotero collection · ${escapeHtml(zoteroManifest.exported_at)}</p>
-        <h1>醴陵 Collection</h1>
-        <p>${zoteroManifest.item_count} 条记录，${zoteroManifest.unique_file_count} 份唯一本地快照，${zoteroManifest.duplicate_file_count} 个重复项。</p>
-      </div>
-      <div class="collection-actions">
-        ${secondaryLink("Manifest JSON", "manifest.json")}
-        ${secondaryLink("Manifest CSV", "manifest.csv")}
-      </div>
-    </section>
-
-    <section class="toolbar" aria-label="Archive filters">
-      <label class="search-box">
-        <span>Search</span>
-        <input type="search" data-search placeholder="Title, URL, Zotero key">
-      </label>
-      <div class="segmented" role="group" aria-label="Kind filter">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="unique" aria-pressed="false">Unique</button>
-        <button type="button" data-filter="duplicate" aria-pressed="false">Duplicates</button>
-      </div>
-      <output data-result-count>${zoteroManifest.item_count} records</output>
-    </section>
-
-    <section class="record-grid" aria-label="Zotero items">
-      ${cards}
-    </section>
-  </main>`;
-  writeText("archives/zotero-liling/index.html", layout({ fromDir, title: "Zotero 醴陵 Collection · Liling Collection", pageClass: "collection-page", body }));
+  const body = renderExpandedCollection({ fromDir, title: `${collectionTag} · 醴陵 Collection` });
+  writeText("archives/zotero-liling/index.html", layout({ fromDir, title: `${collectionTag} · 醴陵 Collection`, pageClass: "collection-page", body }));
 }
 
 function renderZoteroItemPages() {
@@ -262,7 +224,7 @@ function renderZoteroItemPages() {
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="${fileHref(fromDir, "index.html")}">首页</a>
         <span>/</span>
-        <a href="${fileHref(fromDir, "archives/zotero-liling/index.html")}">Zotero 醴陵</a>
+        <a href="${fileHref(fromDir, "archives/zotero-liling/index.html")}">${collectionTag}</a>
         <span>/</span>
         <span>${escapeHtml(item.zotero_parent_key)}</span>
       </nav>
@@ -486,6 +448,19 @@ dt,
 .site-footer {
   color: var(--muted);
   font-size: 13px;
+}
+
+.tag-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border: 1px solid rgba(157, 47, 47, 0.28);
+  border-radius: var(--radius);
+  color: var(--accent-strong);
+  background: rgba(157, 47, 47, 0.08);
+  font-weight: 700;
 }
 
 .archive-list {
